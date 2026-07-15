@@ -6,7 +6,7 @@ Most of them are used and tested on Windows 11, and my current CMake version is 
 
 # Contents
 
-- [OpenGL](OpenGL-Project-CMake-Templates)
+- [OpenGL](#OpenGL-Project-CMake-Templates)
 
 ## OpenGL Project CMake Templates
 
