@@ -55,9 +55,9 @@ file(GLOB_RECURSE APP_SOURCES
 # ===========================
 add_executable(${PROJECT_NAME} ${APP_SOURCES} ${GLAD_SOURCES})
 
-# ==========================================
+# =====================================================
 # 5. Include directories (Target-based in modern CMake)
-# ==========================================
+# =====================================================
 target_include_directories(${PROJECT_NAME} PRIVATE
     "${CMAKE_CURRENT_SOURCE_DIR}/include"
     "${GLAD_DIR}/include"
